@@ -242,7 +242,7 @@ Mme du Châtelet bids me tell you, sir, that last night, being at her writing de
 
 A thousand respects.
 
-[O] The word is printed "m........" in Moland: a suppressed word starting with m, evidently a sexual one (the sense is that Crébillon's play makes Cicero his daughter's lover or similar). I do not guess it. "Pancarte" = a placard or notice, slightly contemptuous: "some Newtonian scrawl". The 1748 play is Crébillon's *Catilina*; the point is Voltaire's grievance, already seen in 2011.
+[O] The word is printed "m........" in Moland: a suppressed word starting with m (eight dots follow the m). The context only tells us that Voltaire says Crébillon accused Cicero of something with regard to his daughter; the page does not let me say what the word was, and I do not guess it. "Pancarte" = a placard or notice, slightly contemptuous: "some Newtonian scrawl". The 1748 play is Crébillon's *Catilina*; the point is Voltaire's grievance, already seen in 2011.
 
 ---
 
@@ -268,7 +268,7 @@ Footnote 1: Éditeurs, de Cayrol et François.
 
 Ah, my dear friend, I have only you left on earth. What a frightful blow! I had written to you of the happiest and most singular delivery; a dreadful death has followed it! And, to crown my grief, I must still stay a day in this abominable Lunéville, which has caused her death. I am going to Cirey with M. du Châtelet; from there I shall come back to weep in your arms for the rest of my unhappy life. Keep Mme d'Argental for us. Write to me through Vassy, at Cirey. Have pity on me, my dear and respectable friend. Write to me at Cirey: that is the only consolation I am capable of.
 
-Footnote 1: Editors, de Cayrol and François. [O] i.e. the printed source of the text: Moland credits the editors of the collection by de Cayrol and François. The note does not say more.
+Footnote 1: Editors, de Cayrol and François. [O] The note says only this ("Éditeurs, de Cayrol et François"); it is probably a credit to a source, but the page does not say so and I do not explain it.
 
 ---
 
@@ -325,7 +325,7 @@ Alas, sir, when I wrote to you of Mme du Châtelet's happy and singular delivery
 I am going to Cirey with M. du Châtelet: everything that bears his name is dear to me. It is dreadful to go and see the house we had so embellished, and where I counted on dying in her arms; but it must be done.
 
 [O] "qui lui avait toujours rendu justice": "lui" is ambiguous (him, d'Argenson, or her, Mme du Châtelet). I take it as d'Argenson ("who had always done him justice") but it is not certain, and "lui" instead of "vous" is odd in a letter addressed to him.
-[O] "Camarades": d'Argenson and Voltaire were schoolfellows (at Louis-le-Grand) and Voltaire calls himself the oldest of his "comrades".
+[O] "Camarades": Voltaire calls himself the oldest of d'Argenson's "comrades". (That they were schoolfellows at Louis-le-Grand is my background knowledge, not on the page.)
 
 ---
 
@@ -423,7 +423,7 @@ Footnote (p. 65, note 2): Au Champbonin, tout près de Vassy.
 
 Cirey, 23 September.
 
-My adorable friend, I am still at Cirey for two days. From there I am going to spend two more days at the house of a friend² of this great man [that is, M. du Châtelet] and of this unfortunate woman, and I come back by short stages, by the road through Saint-Dizier and Meaux. So I shall not have the consolation of seeing you again until the first days of October. I have reread more than once your last letter, and Mme d'Argental's. You are my consolation, my dear angels; you make me love the unhappy remains of my life. There is hardly any likelihood that, on arriving, I shall be able to enjoy that little hovel that would be a palace. I foresee well that the tenants cannot be made to move out on the spot, and that I shall be obliged to lodge at home [in my own house]. I will even admit to you that a house she lived in, while it crushes me with grief, is not disagreeable to me. I do not fear my affliction; I do not flee what speaks to me of her. I love Cirey; I could not bear Lunéville, where I lost her in a manner more fatal than you think; but the places she embellished are dear to me. I have not lost a mistress; I have lost half of myself, a soul for whom mine was made, a friend of twenty years whom I had seen being born [or: "seen born"]. The tenderest father does not love his only daughter otherwise. I like to find the idea of her everywhere; I like to talk to her husband, to her son. In short, griefs do not resemble each other, and that is how mine is made. Believe me, my state is very strange. So, my adorable friend, I shall see you only in eight or ten days: that is an added affliction. Please be so kind as to write to me at Saint-Dizier. May I, on arriving, find Mme d'Argental in good health; and I shall think myself capable of some pleasure. Farewell, the most lovable and most worthy of men.
+My adorable friend, I am still at Cirey for two days. From there I am going to spend two more days at the house of a friend² of this great man [probably M. du Châtelet; see note] and of this unfortunate woman, and I come back by short stages, by the road through Saint-Dizier and Meaux. So I shall not have the consolation of seeing you again until the first days of October. I have reread more than once your last letter, and Mme d'Argental's. You are my consolation, my dear angels; you make me love the unhappy remains of my life. There is hardly any likelihood that, on arriving, I shall be able to enjoy that little hovel that would be a palace. I foresee well that the tenants cannot be made to move out on the spot, and that I shall be obliged to lodge at home [in my own house]. I will even admit to you that a house she lived in, while it crushes me with grief, is not disagreeable to me. I do not fear my affliction; I do not flee what speaks to me of her. I love Cirey; I could not bear Lunéville, where I lost her in a manner more fatal than you think; but the places she embellished are dear to me. I have not lost a mistress; I have lost half of myself, a soul for whom mine was made, a friend of twenty years whom I had seen being born [or: "seen born"]. The tenderest father does not love his only daughter otherwise. I like to find the idea of her everywhere; I like to talk to her husband, to her son. In short, griefs do not resemble each other, and that is how mine is made. Believe me, my state is very strange. So, my adorable friend, I shall see you only in eight or ten days: that is an added affliction. Please be so kind as to write to me at Saint-Dizier. May I, on arriving, find Mme d'Argental in good health; and I shall think myself capable of some pleasure. Farewell, the most lovable and most worthy of men.
 
 Footnote 2: At Champbonin, close to Vassy.
 
@@ -447,3 +447,5 @@ Uncertain readings and things I did not resolve:
 - The Frederick paragraph is only a part of letter 2009; I have not looked at the rest of the letter beyond the footnotes.
 - Moland's dating of the 14 September letter "près de Bar" with a note pointing to Loisey/letter 1934: I have not verified this elsewhere.
 - Not done: no comparison with any other edition (Besterman etc.) and no verification of any date.
+
+- Second pass (23 Dec 2026): all of printed pp. 58-66 (leaves 0065-0073) re-fetched and compared word by word with the French, English checked against French; corrections: none to the French, English or footnote numbering; softened [O] comments (2012 censored word, 2013 editors note, 2015 schoolfellows, 2018 "ce grand homme" bracket in English).

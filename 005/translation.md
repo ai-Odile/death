@@ -64,7 +64,7 @@ Literal gloss [O]: "gardé pour eux" = "kept for themselves"; "les plaisirs, les
 
 ## Notes [O]
 
-- "ce monstre nommé Roi" = "this monster named Roi": a pun, since *roi* means king; the man is the writer Roi (Voltaire's enemy); the letter does not give a first name and Moland's note on the page I read does not identify him. Pun kept as printed ("Roi" capitalised). I do not identify him further.
+- "ce monstre nommé Roi" = "this monster named Roi": a pun, since *roi* means king; the letter does not give a first name and Moland's note on the page I read does not identify him. Pun kept as printed ("Roi" capitalised). I do not identify him; (my background suspicion, not on the page, is that it is the poet Roy, Voltaire's enemy, but I have not checked.)
 - "à frais communs": "at common expense", i.e. everyone chipping in to kill him. That is Voltaire's joke, kept.
 - "quatre vers assez médiocres" = "four rather mediocre verses": Voltaire's own description of the quatrain in the letter. Moland says it is "probably" the one disowned; Longchamp says it is Voltaire's. I take no side.
 - The letter says "il n'y avait pas quatre jours que j'avais relu votre tragédie avec elle": "not four days since I had re-read your tragedy with her" (before her death). Which tragedy is not stated on the page: Mme du Boccage's *Les Amazones* is the one Moland mentions in his vol. X note, but this letter says "votre tragédie" and "votre *Milton*" and Moland's note does not link them. Unidentified in this letter.
@@ -76,3 +76,5 @@ Literal gloss [O]: "gardé pour eux" = "kept for themselves"; "les plaisirs, les
 - Not found: any other printed verses by Voltaire "sur la mort de Mme du Châtelet" in the 1749 printed collections. I did not search the 1749 sources; only Moland. In the Moland vol. X I found only this quatrain. The statement about "vers sur la mort de Mme du Châtelet, dont nous ignorons l'auteur" comes from the OCR only (see above) and was not checked against the image.
 - Letters 2024-2026 (Voltaire's other statements, October 1749) are in 004/translation.md, section D.
 - OCR text: `/tmp/h4/d78305.txt`; images `/tmp/h4/q0557.jpg`, `/tmp/h4/r0077.jpg`.
+
+- Second pass (23 Dec 2026): vol. X p. 544 (leaf 557) and vol. XXXVII p. 70 (leaf 77) re-fetched and compared; French and English match; corrections: [O] note on "Roi" softened (identification was stated as fact).

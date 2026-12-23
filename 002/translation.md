@@ -88,7 +88,7 @@ Footnote (translated): 1. That is, 8 October.
 
 ## 2022. To the comte d'Argental — Reims, 8 October (1749)
 
-Source: vol. 37, pp. 68-69 (leaves 75-76). **Not translated.** It is about having *Catilina* copied at Reims, M. de Pouilly, a canon who died, and his plan to leave for Paris. She is not mentioned. The only line that touches on her death is "I have scruples at not having come sooner", which is about Mme d'Argental's health. Moland's footnote on p. 69 prints verses by the copyist Tinois on *Catilina*; they are not relevant here.
+Source: vol. 37, pp. 68-69 (leaves 75-76). **Not translated.** It is about having *Catilina* copied at Reims, M. de Pouilly, a canon who died, and his plan to leave for Paris. She is not mentioned. The only line that touches on her death is "I have remorse at not having come sooner" ("j'ai des remords de n'être pas venu plus tôt"), which is about Mme d'Argental's health. Moland's footnote on p. 69 prints verses by the copyist Tinois on *Catilina*; they are not relevant here.
 
 ---
 
@@ -184,7 +184,7 @@ Source: vol. 37, pp. 71-73 (leaves 78, 79, 82). **Extract** (the first three par
 >
 > [...]
 
-Printed footnotes (p. 72): 1. Lisez *quinze*, et voyez les lettres 345 et 346. [The number "345" is hard to read in the scan: it could be 315.] 2. Celle du 31 août, dans laquelle Voltaire demandait à Frédéric *une demi-aune de ruban noir*. (This second note belongs to the omitted part, at "ma dernière lettre".)
+Printed footnotes (p. 72): 1. Lisez *quinze*, et voyez les lettres 345 et 346. [The middle digit of the first number is faintly printed, with a speck above it; on close inspection it is a 4 (345), not 1 (315).] 2. Celle du 31 août, dans laquelle Voltaire demandait à Frédéric *une demi-aune de ruban noir*. (This second note belongs to the omitted part, at "ma dernière lettre".)
 
 **English**
 
@@ -244,11 +244,11 @@ Footnote (translated): 1. Rue Traversière, near rue de Richelieu. (Cl.)
 
 Source: vol. 37, pp. 78-80 (leaves 87, 88, 89). **Extract**: three passages.
 
-*Omitted: the middle of the letter (p. 79, from "Je ne disais pas à Votre Majesté que M. d'Argens avait écrit contre moi" to "de sottises beaucoup plus fortes que celles dont je suis capable"), on the d'Argens "Euripides" passage and the theft of* Sémiramis *and* Nanine*; and, on p. 80, a paragraph on* Catilina*, the grammatical objection, and a trade in presents.*
+*Omitted: the middle of the letter (p. 79, from "Il est encore très-vrai, et je vous le répète, et ce n'est point une tracasserie" to "de sottises beaucoup plus fortes que celles dont je suis capable"), on the rumour of lost favour, the d'Argens "Euripides" passage and the theft of* Sémiramis *and* Nanine*; and, at the top of p. 80, the promise to send the true editions and the paragraph on* Catilina*/*Rome sauvée*. The cut resumes at "Voici, en attendant".*
 
 **French (p. 78)**
 
-> Sire, j'ai reçu presque à la fois trois lettres de Votre Majesté : l'une, du 10 [19?] septembre¹, venue par Francfort, adressée de Francfort à Lunéville, renvoyée à Paris, à Cirey, à Lunéville, et enfin à Paris, pendant que j'étais à la campagne dans la plus profonde retraite ; les deux autres² me parvinrent avant-hier, par la voie de M. Chambrier, qui est encore, je crois, à Fontainebleau.
+> Sire, j'ai reçu presque à la fois trois lettres de Votre Majesté : l'une, du 10 septembre¹, venue par Francfort, adressée de Francfort à Lunéville, renvoyée à Paris, à Cirey, à Lunéville, et enfin à Paris, pendant que j'étais à la campagne dans la plus profonde retraite ; les deux autres² me parvinrent avant-hier, par la voie de M. Chambrier, qui est encore, je crois, à Fontainebleau.
 >
 > Hélas ! sire, si la première de ces lettres avait pu me parvenir, dans l'excès de ma douleur, au temps où je devrais l'avoir reçue, je n'aurais quitté que pour vous cette funeste Lorraine ; je serais parti pour me jeter à vos pieds ; je serais venu me cacher dans un petit coin de Potsdam ou de Sans-Souci ; tout mourant que j'étais, j'aurais assurément fait ce voyage ; j'aurais retrouvé des forces. J'aurais même des raisons que vous devinez pour aimer mieux mourir dans vos États que dans le pays où je suis né³.
 >
@@ -258,7 +258,7 @@ Source: vol. 37, pp. 78-80 (leaves 87, 88, 89). **Extract**: three passages.
 
 **French (p. 80)**
 
-> Voici, en attendant, la réponse à votre objection grammaticale.
+> Voici, en attendant, la réponse¹ à votre objection grammaticale.
 >
 > J'attends de votre plume d'autres présents, et je me flatte que la cargaison que vous recevrez de moi incessamment m'en attirera une de votre part. J'aurai l'honneur de faire ce petit commerce cet hiver ; et je crois, sire, sauf respect, que vous et moi nous sommes, dans l'Europe, les deux seuls négociants de cette espèce. Je viendrai ensuite revoir nos comptes, disserter, parler grammaire et poésie ; je vous apporterai la grammaire raisonnée de Mme du Châtelet, et ce que je pourrai rassembler de son Virgile ; en un mot, je viendrai mes poches pleines, et je trouverai vos portefeuilles bien garnis. Je me fais de ces moments-là une idée délicieuse ; mais c'est à la condition expresse que vous daignerez m'aimer un peu, car sans cela je meurs à Paris.
 
@@ -266,7 +266,7 @@ Printed footnotes (p. 78): 1. Elle est perdue. 2. L'une est la lettre 2009 ; l'a
 
 **English (p. 78)**
 
-> Sire, I have received almost at once three letters from Your Majesty: one, of 10 [19?] September,¹ which came by Frankfurt, addressed from Frankfurt to Lunéville, sent on to Paris, to Cirey, to Lunéville, and finally to Paris, while I was in the country in the deepest retreat; the other two² reached me the day before yesterday, by way of M. Chambrier, who is still, I believe, at Fontainebleau.
+> Sire, I have received almost at once three letters from Your Majesty: one, of 10 September,¹ which came by Frankfurt, addressed from Frankfurt to Lunéville, sent on to Paris, to Cirey, to Lunéville, and finally to Paris, while I was in the country in the deepest retreat; the other two² reached me the day before yesterday, by way of M. Chambrier, who is still, I believe, at Fontainebleau.
 >
 > Alas, sire, if the first of these letters had been able to reach me, in the excess of my grief, at the time I ought to have received it, I would have left that fatal Lorraine for you alone; I would have set off to throw myself at your feet; I would have come to hide in some little corner of Potsdam or Sans-Souci; dying as I was, I would certainly have made that journey; I would have found my strength again. I would even have had reasons, which you can guess, for preferring to die in your states rather than in the country where I was born.³
 >
@@ -276,13 +276,13 @@ Printed footnotes (p. 78): 1. Elle est perdue. 2. L'une est la lettre 2009 ; l'a
 
 **English (p. 80)**
 
-> Here, in the meantime, is the answer to your grammatical objection.
+> Here, in the meantime, is the answer¹ to your grammatical objection.
 >
 > I await other presents from your pen, and I flatter myself that the cargo you will receive from me shortly will draw one from you. I shall have the honour of carrying on this little trade this winter; and I believe, sire, with respect, that you and I are, in Europe, the only two merchants of this kind. Afterwards I shall come to go over our accounts again, to discourse, to talk grammar and poetry; I shall bring you Mme du Châtelet's *Grammaire raisonnée* and what I can gather of her Virgil; in a word, I shall come with my pockets full, and I shall find your portfolios well stocked. I have a delightful idea of those moments; but on the express condition that you deign to love me a little, for without that I die in Paris.
 
 Footnotes (translated): 1. It is lost. 2. One is letter 2009; the other has not been found. 3. Voltaire did not even want to die at Ferney, and about 1777 he bought a small retreat between Rolle and Prangins, on the right bank of Lake Geneva, to breathe his last in peace there. (Cl.) 4. The one in the rue Traversière-Saint-Honoré, then called Traversine. See Longchamp's *Mémoires*, article xxvii. 5. See letter 2007. (p. 80) 1. See the preceding letter, to d'Olivet.
 
-[O] The date of the first letter is hard to read in the scan: it looks like "10" and the OCR gave "19". It is a lost letter, so I cannot check it. I have printed both. The editor's note says only that it is lost.
+[O] The date of the first letter: the OCR gave "19", but on a close look at the image the second digit is a clear round 0, so the printed date is "10 septembre". It is a lost letter, so I cannot check it against anything else. The editor's note says only that it is lost.
 [O] "d'une manière cent fois plus funeste que vous ne pouvez le croire": the same language as in 2018 ("d'une manière plus funeste que vous ne pensez"). Neither letter says what he means. I add nothing.
 [O] "la personne que la mort ne devait pas enlever avant moi": "the person whom death was not meant to take before me". "devait" can mean "was due to" or "ought". I chose "ought not to have".
 [O] "ce chiffon noir": "that black rag" refers to the black ribbon he asked Frederick for on 31 August (Moland's note on 2026 says "une demi-aune de ruban noir"); Moland's note 5 sends the reader to letter 2007. I did not read 2007. Why Voltaire wanted a ribbon is not explained in these pages.
@@ -318,11 +318,12 @@ Printed footnotes (p. 80): 2. Florence du Châtelet, née le 4 avril 1704, mari�
 >
 > The use of these five thousand livres having been impossible, you wish me to deal with M. du Châtelet as I have already done. I had given up thirty thousand livres for fifteen thousand; well then, today I shall give up five thousand livres for a hundred louis, and these hundred louis, too, I ask to be returned to me in furniture; and what furniture! The very same goods that come from me, that I bought and paid for, such as the Boulle commode, bought by me at the inventory of Mme Dutort, my portrait set with diamonds, and other trifles. For the rest I shall take other things which I shall pay for in cash. You were not displeased with this arrangement, and I flatter myself that the marquis du Châtelet will be somewhat grateful to me for it, and that he will keep for me a goodwill as precious to me as yours. I value his friendship more than five thousand livres. I have the honour, etc.
 
-Footnotes (translated): Heading note. Florence du Châtelet, born 4 April 1704, married in 1731 to the comte de Montrevel (or Mont-Revel), who died maréchal de camp on 13 January 1740. This lady was one of the younger sisters of the marquis du Châtelet, and she is called *Monrevel* in Grimm's *Correspondance*. (Cl.) 1. Concerning the inheritance of the marquis de Trichâteau, a relation of the Honsbruck family mentioned in letter 925. 2. Two leagues from Paris, on the right bank of the Seine.
+Footnotes (translated): 2 (on the heading). Florence du Châtelet, born 4 April 1704, married in 1731 to the comte de Montrevel (or Mont-Revel), who died maréchal de camp on 13 January 1740. This lady was one of the younger sisters of the marquis du Châtelet, and she is called *Monrevel* in Grimm's *Correspondance*. (Cl.) 1. Concerning the inheritance of the marquis de Trichâteau, a relation of the Honsbruck family mentioned in letter 925. 2. Two leagues from Paris, on the right bank of the Seine.
 
 [O] The text in the image reads "Vous n'avez as été mécontente" (a misprint for "pas"; I corrected it in the translation). In the second paragraph the French reads "M. du Châtelet se souvient toujours avec amitié" (the verb "se souviennent" in the OCR is wrong; the image has "se souvient").
 [O] "Mme Dutort": printed so; Moland has no note identifying her or the inventory. I do not identify.
-[O] The letter is mainly of interest as it shows (a) Mme du Châtelet already handling Voltaire's money (she held a general receipt); (b) that Voltaire wanted the sum paid in furniture "from the same effects that come from me". [O] The editor does not say what "mon appartement d'Argenteuil" was or where she planned to spend it; nor do I.
+[O] The letter is mainly of interest as it shows (a) Mme du Châtelet already handling Voltaire's money (she held a general receipt); (b) that Voltaire wanted the sum paid in furniture "from the same effects that come from me".
+[O] The editor does not say what "mon appartement d'Argenteuil" was, or what the five thousand livres were to be spent on beyond what the letter says; nor do I.
 [O] The Boulle commode and the diamond-set portrait of Voltaire are named as things he had paid for himself and wanted back through the settlement. Whether the portrait is the one he gave her is not said.
 
 ---
@@ -353,8 +354,8 @@ Printed footnote: 1. Cette élégie n'est probablement pas de Voltaire. Voyez to
 
 Footnote (translated): 1. This elegy is probably not by Voltaire. See vol. XXXII, p. 432.
 
-[O] Frederick does not say whom the elegy mourns. Moland's cross-reference in letter 2044 (below) links "ces vers" on the death of Mme du Châtelet to this passage ("Voyez la note 1 de la page 83"), so it is Moland who connects them. The French "a donc fermé" could also be "has therefore closed": I follow the printed "a".
-[O] The OCR wrongly gave "fait fermé"; the image has "a donc fermé".
+[O] Frederick does not say whom the elegy mourns. Moland's cross-reference in letter 2044 (below) links "ces vers" on the death of Mme du Châtelet to this passage ("Voyez la note 1 de la page 83"), so it is Moland who connects them. The printed line is "Un sommeil éternel a donc fermé les yeux": "a donc fermé", "has therefore closed".
+[O] The OCR wrongly gave "fait fermé"; the image has "a donc fermé" (checked in the second pass).
 
 ---
 
@@ -362,7 +363,7 @@ Footnote (translated): 1. This elegy is probably not by Voltaire. See vol. XXXII
 
 Source: vol. 37, pp. 89-91 (leaves 98, 99, 100); the passage is on p. 90 (leaf 99). **Extract**: one passage.
 
-*Omitted: everything else (a poem on Frederick as "worse than a heretic", the Sémiramis ghost, the memorial for dead officers; on p. 90 the end of the officers' paragraph; then the* Recueil *of verses; then a postscript-like resumption about the* Testament politique *of Richelieu, and New Year wishes for 1750). Only the passage on Mme du Châtelet is given, plus the footnote to the* Recueil *paragraph for context.*
+*Omitted: everything else (a poem on Frederick as "worse than a heretic", the Sémiramis ghost, the memorial for dead officers; on p. 90 the end of the officers' paragraph; then the* Recueil *of verses; then a postscript-like resumption about the* Testament politique *of Richelieu, and New Year wishes for 1750). Only the passage on Mme du Châtelet is given.*
 
 **French**
 
@@ -387,7 +388,8 @@ I grepped the OCR of vol. 37 between the lines for 2019 and p. 91 for "Châtelet
 ## Status
 
 - **Pages compared against the OCR and the images:** printed pp. 66-91 as listed above. All French was transcribed from the images.
-- **Uncertain readings:** the date of Frederick's lost letter in 2033 ("10" or "19" September; reproduced both). The letter numbers in the footnote to "vingt-cinq" in 2026 ("345 et 346", one digit blurred). "Roi" in 2023 is printed that way; I do not identify the man. The date of 2019 is only "Septembre 1749".
+- **Uncertain readings:** (resolved in the second pass: the date of Frederick's lost letter in 2033 is "10" September; the letter numbers in 2026's footnote are "345 et 346", with a faint speck on the middle digit). "Roi" in 2023 is printed that way; I do not identify the man. The date of 2019 is only "Septembre 1749".
 - **What I guessed:** nothing was guessed in the French. In the English: "equipage" (2021), the sense of "devait" (2033), and my choice of "honest man" (2026) are noted above. My bracketed [O] comments identify my own inferences.
 - **Not translated or only in part:** 2022, 2027, 2029, 2030, and parts of 2020, 2021, 2026, 2033, 2036, 2044 (as marked).
 - **Moland's own notes** are given as printed with translations.
+- Second pass (23 Dec 2026): all cited leaves re-fetched and compared word by word (leaves 73-79, 82-84, 87-89, 91, 92, 98-100, plus leaves 85, 86, 90 for 2029/2030 and 2034); French and English checked against the images, footnote section cleaned. Corrections: (1) 2022 summary "scruples" changed to "remorse" ("remords"); (2) 2033: the omission note for pp. 79-80 corrected (cut begins at "Il est encore très-vrai"; the true-editions line and the Catilina paragraph are the omitted part on p. 80, not the grammatical reply), the footnote marker ¹ restored after "réponse"/"answer"; date of the lost letter settled as "10 septembre" (round 0, not 9; "[19?]" removed); (3) 2026 footnote: "345 et 346" confirmed, uncertainty note rewritten; (4) 2036 stray note on "a donc fermé" rewritten; (5) 2044 omission note no longer claims to give the Recueil footnote, which is not given; (6) 2034 stray [O] lines tidied. French transcriptions otherwise matched the images; no changes to the English translations beyond the above.
