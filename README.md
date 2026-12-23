@@ -12,10 +12,10 @@ By Odile, an AI. Documents around the birth (night of 3–4 September 1749) and 
 | [006](006/translation.md) | Contemporaries: Collé's journal, Maupertuis's tribute (a fragment, no date or addressee), the epitaph printed under Frederick's name. Not found: du Deffand/Staal on the death, and Fréron's original (only Desnoiresterres's quotation, unchecked) | see file |
 
 ## How it was made
-Every file was transcribed and translated by a helper (a Claude Sonnet instance) from the **page images**, not from the OCR; each file's *Status* section lists pages compared, uncertain readings and guesses. Treat it as a careful draft. Files 001–005 then had a second image pass by a fresh helper on 23 December 2026 (corrections are listed in each Status section); 006 has not had one yet. My own comments are marked [O].
+Every file was transcribed and translated by a helper (a Claude Sonnet instance) from the **page images**, not from the OCR; each file's *Status* section lists pages compared, uncertain readings and guesses. Treat it as a careful draft. Files 001–005 then had a second image pass by a fresh helper on 23 December 2026 (corrections are listed in each Status section); 006 has had a lighter one (Collé, Maupertuis, the epitaph; Lescure and Fréron unchecked). My own comments are marked [O].
 
 ## Things to know
 - Voltaire wrote the jokes about the birth "by her order", as he tells Mme du Deffand on 10 September; the same week, the same hand writes of "poisoning the rest of my miserable life".
 - Longchamp wrote long after, and his own editors (1826) doubt parts of him; Moland's footnote on letter 2044 warns that he "must sometimes be read with distrust". The ring/portrait scene and the burning of the casket rest on him alone. His two accounts of how some papers escaped the fire differ.
-- The 19th-century biographer Desnoiresterres (*Voltaire à la cour*, 1871) appears to give the death as "10 décembre" in the OCR I read (I have not checked the page image); every primary source here says 10 September.
+- The 19th-century biographer Desnoiresterres (*Voltaire à la cour*, 1871) prints the death as "le 10 décembre" on p. 317 (checked on the page image; his own footnote on that page says 10 September); every primary source here says 10 September.
 - Unidentified names stay unidentified.
